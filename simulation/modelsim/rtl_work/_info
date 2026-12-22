@@ -1,0 +1,539 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/simulation/modelsim
+vadder
+Z1 !s110 1797930072
+!i10b 1
+!s100 jXE67fZjiCj2W4l?`i:H?0
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+Ib=PYNT`fc^RMnH<8aX3j[2
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z4 w1793941811
+8C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/adder.v
+FC:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/adder.v
+!i122 19
+L0 4 8
+Z5 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z6 !s108 1797930072.000000
+!s107 C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/adder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components|C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/adder.v|
+!i113 1
+Z7 o-vlog01compat -work work
+Z8 !s92 -vlog01compat -work work +incdir+C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components
+Z9 tCvgOpt 0
+valu
+Z10 !s110 1797930071
+!i10b 1
+!s100 HoS;<[EAMKId0czAWbjfS3
+R2
+Ig4LeV<Te_NjSI<;M;?TE;2
+R3
+R0
+R4
+8C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/alu.v
+FC:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/alu.v
+!i122 18
+L0 3 53
+R5
+r1
+!s85 0
+31
+Z11 !s108 1797930071.000000
+!s107 C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/alu.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components|C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/alu.v|
+!i113 1
+R7
+R8
+R9
+valu_decoder
+R10
+!i10b 1
+!s100 YQ4ZXPF:VBCOMbG<YKId;2
+R2
+IE]4fNNH@kV``6[4LXob;e1
+R3
+R0
+R4
+8C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/alu_decoder.v
+FC:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/alu_decoder.v
+!i122 17
+L0 3 79
+R5
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/alu_decoder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components|C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/alu_decoder.v|
+!i113 1
+R7
+R8
+R9
+vbranching_unit
+Z12 !s110 1797930070
+!i10b 1
+!s100 NM<Fh;5QTYCeoaRSnXTBc3
+R2
+IRNT4Mob]hkYJ53cCL`=o_2
+R3
+R0
+R4
+8C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/branching_unit.v
+FC:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/branching_unit.v
+!i122 8
+L0 5 23
+R5
+r1
+!s85 0
+31
+Z13 !s108 1797930070.000000
+!s107 C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/branching_unit.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components|C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/branching_unit.v|
+!i113 1
+R7
+R8
+R9
+vcontroller
+R10
+!i10b 1
+!s100 L[=:]7]i7oTSbCO5@I3K22
+R2
+Ig?[X?181J2[I=BJnK`;hI1
+R3
+R0
+R4
+8C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/controller.v
+FC:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/controller.v
+!i122 16
+L0 2 36
+R5
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/controller.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components|C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/controller.v|
+!i113 1
+R7
+R8
+R9
+vdata_mem
+Z14 !s110 1797930069
+!i10b 1
+!s100 8OA1LHZAY9Bh4ZXHNed=d1
+R2
+IMeMzU1=R5[_OFZQEXR>[o0
+R3
+R0
+w1793943207
+8C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/data_mem.v
+FC:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/data_mem.v
+!i122 2
+L0 1 58
+R5
+r1
+!s85 0
+31
+Z15 !s108 1797930069.000000
+!s107 C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/data_mem.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code|C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/data_mem.v|
+!i113 1
+R7
+Z16 !s92 -vlog01compat -work work +incdir+C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code
+R9
+vdatapath
+R10
+!i10b 1
+!s100 D]:9RFec4Yl:[3oJ25Rk_1
+R2
+IKZK^EVoOzQahG]oRgYFLb3
+R3
+R0
+R4
+8C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/datapath.v
+FC:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/datapath.v
+!i122 15
+L0 3 197
+R5
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/datapath.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components|C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/datapath.v|
+!i113 1
+R7
+R8
+R9
+vhazard_unit
+R14
+!i10b 1
+!s100 aTkUGe9>AeCBC]9SA2KN?1
+R2
+IGaDaETYN;YE0dTaA0UY>92
+R3
+R0
+R4
+8C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/hazard_unit.v
+FC:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/hazard_unit.v
+!i122 3
+L0 5 36
+R5
+r1
+!s85 0
+31
+R15
+!s107 C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/hazard_unit.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components|C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/hazard_unit.v|
+!i113 1
+R7
+R8
+R9
+vimm_extend
+R10
+!i10b 1
+!s100 KCY0HN8a_SDDT@o^3341e2
+R2
+IYY=9?zZOzdeMi^d:LDVIH0
+R3
+R0
+R4
+8C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/imm_extend.v
+FC:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/imm_extend.v
+!i122 14
+L0 3 21
+R5
+r1
+!s85 0
+31
+R13
+!s107 C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/imm_extend.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components|C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/imm_extend.v|
+!i113 1
+R7
+R8
+R9
+vinstr_mem
+R1
+!i10b 1
+!s100 ?T^1ZKDKFh8Il@H33flS10
+R2
+I7;`7FlTCP:6`>27k9c2^n3
+R3
+R0
+R4
+8C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/instr_mem.v
+FC:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/instr_mem.v
+!i122 20
+L0 4 18
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/instr_mem.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code|C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/instr_mem.v|
+!i113 1
+R7
+R16
+R9
+vmain_decoder
+R12
+!i10b 1
+!s100 <VP0h>2ecJLcjD>fJSbZn3
+R2
+Ih4l9?bA`e;S=<[kNcn3Y`0
+R3
+R0
+R4
+8C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/main_decoder.v
+FC:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/main_decoder.v
+!i122 13
+Z17 L0 4 42
+R5
+r1
+!s85 0
+31
+R13
+!s107 C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/main_decoder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components|C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/main_decoder.v|
+!i113 1
+R7
+R8
+R9
+vmux2
+R12
+!i10b 1
+!s100 O<Ld`3jD6QL?6PIEe_QAk1
+R2
+IkM>THziL58a[m4Th]9o:h2
+R3
+R0
+R4
+8C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/mux2.v
+FC:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/mux2.v
+!i122 12
+Z18 L0 4 9
+R5
+r1
+!s85 0
+31
+R13
+!s107 C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/mux2.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components|C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/mux2.v|
+!i113 1
+R7
+R8
+R9
+vmux3
+R12
+!i10b 1
+!s100 fShz_RzH66YN6G@4dH?@Y3
+R2
+I]D0`ZCBc7V[e?De2G>6m=1
+R3
+R0
+R4
+8C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/mux3.v
+FC:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/mux3.v
+!i122 11
+R18
+R5
+r1
+!s85 0
+31
+R13
+!s107 C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/mux3.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components|C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/mux3.v|
+!i113 1
+R7
+R8
+R9
+vpl_reg_de
+R14
+!i10b 1
+!s100 4UB:B7iH0b>n0l>B?>Eoa0
+R2
+IEHCAl7>A_dSiaTonN=FFo3
+R3
+R0
+R4
+8C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/pl_reg_de.v
+FC:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/pl_reg_de.v
+!i122 5
+L0 4 68
+R5
+r1
+!s85 0
+31
+R15
+!s107 C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/pl_reg_de.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components|C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/pl_reg_de.v|
+!i113 1
+R7
+R8
+R9
+vpl_reg_em
+R14
+!i10b 1
+!s100 9H1Od>cn@JUBGH<KHe:PQ0
+R2
+Iz8?R9RgmTE^VGa9]nnlM?0
+R3
+R0
+R4
+8C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/pl_reg_em.v
+FC:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/pl_reg_em.v
+!i122 4
+R17
+R5
+r1
+!s85 0
+31
+R15
+!s107 C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/pl_reg_em.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components|C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/pl_reg_em.v|
+!i113 1
+R7
+R8
+R9
+vpl_reg_fd
+R12
+!i10b 1
+!s100 1z]KO001W^^z1[T2DF62h3
+R2
+ILZ42>oIFWIDc]bool_9<42
+R3
+R0
+R4
+8C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/pl_reg_fd.v
+FC:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/pl_reg_fd.v
+!i122 7
+L0 4 20
+R5
+r1
+!s85 0
+31
+R13
+!s107 C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/pl_reg_fd.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components|C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/pl_reg_fd.v|
+!i113 1
+R7
+R8
+R9
+vpl_reg_mw
+R12
+!i10b 1
+!s100 X39Nfc8lzO5M29GUAmHld1
+R2
+IJHkzm2HEFTCPNUeH[z3:22
+R3
+R0
+R4
+8C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/pl_reg_mw.v
+FC:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/pl_reg_mw.v
+!i122 6
+R17
+R5
+r1
+!s85 0
+31
+R15
+!s107 C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/pl_reg_mw.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components|C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/pl_reg_mw.v|
+!i113 1
+R7
+R8
+R9
+vpl_riscv_cpu
+R14
+!i10b 1
+!s100 k[FKHWO:HWKhMd>l?fQVA0
+R2
+I5nST?]iKTW4omTT@mHKed1
+R3
+R0
+R4
+8C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/pl_riscv_cpu.v
+FC:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/pl_riscv_cpu.v
+!i122 0
+L0 4 46
+R5
+r1
+!s85 0
+31
+R15
+!s107 C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/pl_riscv_cpu.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code|C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/pl_riscv_cpu.v|
+!i113 1
+R7
+R16
+R9
+vreg_file
+R12
+!i10b 1
+!s100 Li:Q417[QPbP7SjBB^fQ:0
+R2
+IIi]PzdnM?@Kn2=EQC]>IO2
+R3
+R0
+R4
+8C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/reg_file.v
+FC:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/reg_file.v
+!i122 10
+L0 7 26
+R5
+r1
+!s85 0
+31
+R13
+!s107 C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/reg_file.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components|C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/reg_file.v|
+!i113 1
+R7
+R8
+R9
+vreset_ff
+R12
+!i10b 1
+!s100 CjGL^TTBnmiOHnaoizX4Y1
+R2
+I[Ol0=F3DkHznjXY>S9Zi]1
+R3
+R0
+R4
+8C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/reset_ff.v
+FC:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/reset_ff.v
+!i122 9
+L0 4 14
+R5
+r1
+!s85 0
+31
+R13
+!s107 C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/reset_ff.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components|C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/components/reset_ff.v|
+!i113 1
+R7
+R8
+R9
+vriscv_cpu
+R14
+!i10b 1
+!s100 LGQEQW2X4NSFSeONB@zU83
+R2
+ICi>R>LmZmf?3E[o3hzN[J0
+R3
+R0
+R4
+8C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/riscv_cpu.v
+FC:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/riscv_cpu.v
+!i122 1
+L0 2 32
+R5
+r1
+!s85 0
+31
+R15
+!s107 C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/riscv_cpu.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code|C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/code/riscv_cpu.v|
+!i113 1
+R7
+R16
+R9
+vtb
+R1
+!i10b 1
+!s100 ffGMS?[SoCD@A`BQWGO8R0
+R2
+IdE?IKZJNO6iji=VEY<U?l1
+R3
+R0
+R4
+8C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/.test/tb.v
+FC:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/.test/tb.v
+!i122 21
+L0 38 429
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/.test/tb.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/.test|C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/.test/tb.v|
+!i113 1
+R7
+!s92 -vlog01compat -work work +incdir+C:/Users/l/Desktop/lq_4952_task3b/lq_4952_task3b/task3b_pl_riscv_cpu/.test
+R9

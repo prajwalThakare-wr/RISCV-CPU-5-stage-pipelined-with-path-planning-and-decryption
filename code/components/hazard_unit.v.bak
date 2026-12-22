@@ -1,0 +1,45 @@
+// hazard_unit.v - purely combinational (no clock, no state)
+//
+//  1. Data hazards    -> ForwardAE / ForwardBE
+//        2'b00 : value read from the register file (no hazard)
+//        2'b01 : forward ResultW   (instruction in Writeback)
+//        2'b10 : forward ALUResultM (instruction in Memory)  <- higher priority
+//  2. Load-use hazard -> StallF, StallD, FlushE
+//  3. Control hazard  -> FlushD, FlushE
+
+module hazard_unit (
+    input  [4:0] Rs1D, Rs2D,          // sources of the instruction in Decode
+    input  [4:0] Rs1E, Rs2E, RdE,     // sources / destination of the instruction in Execute
+    input  [4:0] RdM,  RdW,           // destinations in Memory / Writeback
+    input        RegWriteM, RegWriteW,
+    input        ResultSrcE0,         // 1 => instruction in Execute is a load
+    input        PCSrcE,              // 1 => branch/jump in Execute is taken
+    output reg [1:0] ForwardAE, ForwardBE,
+    output       StallF, StallD,
+    output       FlushD, FlushE
+);
+
+// ---------- 1. forwarding ----------
+always @(*) begin
+    // operand A
+    if      (RegWriteM && (RdM != 5'b0) && (RdM == Rs1E)) ForwardAE = 2'b10;
+    else if (RegWriteW && (RdW != 5'b0) && (RdW == Rs1E)) ForwardAE = 2'b01;
+    else                                                  ForwardAE = 2'b00;
+
+    // operand B
+    if      (RegWriteM && (RdM != 5'b0) && (RdM == Rs2E)) ForwardBE = 2'b10;
+    else if (RegWriteW && (RdW != 5'b0) && (RdW == Rs2E)) ForwardBE = 2'b01;
+    else                                                  ForwardBE = 2'b00;
+end
+
+// ---------- 2. load-use stall ----------
+wire lwStall = ResultSrcE0 && (RdE != 5'b0) && ((RdE == Rs1D) || (RdE == Rs2D));
+
+assign StallF = lwStall;
+assign StallD = lwStall;
+
+// ---------- 3. control hazard + bubble insertion ----------
+assign FlushD = PCSrcE;
+assign FlushE = lwStall | PCSrcE;
+
+endmodule
